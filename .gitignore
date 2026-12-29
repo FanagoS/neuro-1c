@@ -1,0 +1,20 @@
+# Локальные настройки и поставки
+.env*
+config.json
+config.toml
+*.log
+*.zip
+*.exe
+*.cfe
+*.cf
+*.dt
+*.key
+*.pem
+*.pfx
+*.bak
+*.local.*
+.private/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,48 @@
+name: Предложение
+description: Предложить новую возможность или улучшить документацию.
+title: "[Предложение] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Обсуждение публичное. Для вопросов о заказе и активации на сайте есть [закрытая поддержка](https://account.neuro-1c.ru/contact?topic=support).
+  - type: dropdown
+    id: product
+    attributes:
+      label: Продукт
+      options:
+        - MCP Inspector
+        - Атлас кода
+        - Совместная работа программ
+        - Документация и примеры
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Рабочая задача
+      description: Какой результат хотите получить?
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Как решаете её сейчас?
+      description: Какой шаг приходится повторять вручную?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Как проверить улучшение?
+      description: Опишите конкретный пример результата.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Перед публикацией
+      options:
+        - label: В сообщении и вложениях нет ключей, паролей, адресов баз, данных заказчика и личной информации.
+          required: true

@@ -1,0 +1,12 @@
+{
+  "default_base": "demo",
+  "bases": [
+    {
+      "name": "demo",
+      "url": "https://example.invalid/demo/hs/mcp-inspector",
+      "user_env": "INSPECTOR_USER",
+      "password_env": "INSPECTOR_PASSWORD",
+      "allow_bsl": false
+    }
+  ]
+}

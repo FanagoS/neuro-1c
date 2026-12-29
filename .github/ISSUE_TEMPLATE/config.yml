@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Заказ, оплата или активация на сайте
+    url: https://account.neuro-1c.ru/contact?topic=support
+    about: Закрытое обращение в поддержку Нейро 1С. Для заказа на Инфостарте пишите через площадку.
+  - name: Конфиденциальное сообщение о безопасности
+    url: https://account.neuro-1c.ru/contact?topic=support
+    about: Укажите тему «Безопасность». Не публикуйте детали в открытом обсуждении.
