@@ -4,6 +4,13 @@
 
 Выбранные изменения версий для Windows x64. Установочные файлы доступны там, где оформлена подписка. [Обновления на сайте](https://neuro-1c.ru/guide/updates) · [Личный кабинет](https://account.neuro-1c.ru/licenses)
 
+## 29 декабря 2026 · MCP Inspector 1.9.1 и Атлас кода 1.8.0
+
+- [Inspector 1.9.1](https://github.com/FanagoS/mcp-inspector-1c/releases/tag/v1.9.1) объединяет 34 инструмента. Добавлены обезличивание, сверка Excel, перехваты, роли, разбор СКД, проверка обновлений, сверка оборотов и YAxUnit с проверкой форм. [Новые примеры](https://github.com/FanagoS/mcp-inspector-1c/blob/main/docs/checks.md).
+- [Атлас 1.8.0](https://github.com/FanagoS/atlas-code-1c/releases/tag/v1.8.0) показывает досье, вызовы BSL, расширения, проекты и поколения графа, шаблоны и справку по БСП. Сохраняется выбор статистики из 1.2.6. [Обновление](https://github.com/FanagoS/atlas-code-1c/blob/main/docs/upgrade.md).
+
+Обновляйте программы независимо. Для поиска карточек в Inspector при замене Atlas.exe [обновите его хеш](quickstart/together.md).
+
 ## 29 декабря 2026 · Атлас кода 1.2.6
 
 В разделе **Подписка** у владельца сетевой подписки появился переключатель статистики использования. Передача по умолчанию выключена. Её можно отключить в любой момент. [Что учитывает статистика](https://neuro-1c.ru/products/16#usage-statistics)

@@ -22,7 +22,7 @@ body:
     id: version
     attributes:
       label: Версии программы и окружения
-      description: Например, Inspector 1.1.0, Windows 11, учебная база, Codex.
+      description: Например, Inspector 1.9.1, Windows 11, учебная база, Codex.
     validations:
       required: true
   - type: textarea

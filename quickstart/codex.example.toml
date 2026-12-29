@@ -4,3 +4,7 @@ args = ['--config', 'C:\MCPInspector\config.json']
 env_vars = ["INSPECTOR_USER", "INSPECTOR_PASSWORD"]
 startup_timeout_sec = 120
 tool_timeout_sec = 300
+
+[mcp_servers.inspector.env]
+INSPECTOR_READ_ONLY = "1"
+INSPECTOR_PRIVACY = "on"
