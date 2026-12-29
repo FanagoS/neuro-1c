@@ -1,5 +1,7 @@
 # Быстрый старт
 
+Новые материалы выходят в отдельных репозиториях. [MCP Inspector](https://github.com/FanagoS/mcp-inspector-1c) · [Атлас кода](https://github.com/FanagoS/atlas-code-1c) · [Совместная работа](together.md)
+
 | Задача | Что открыть |
 |---|---|
 | Подключить учебную базу к Codex | [Inspector по шагам](inspector.md) |

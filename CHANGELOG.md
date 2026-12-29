@@ -1,5 +1,7 @@
 # Обновления Нейро 1С
 
+Новые материалы выходят в отдельных репозиториях. [MCP Inspector](https://github.com/FanagoS/mcp-inspector-1c) · [Атлас кода](https://github.com/FanagoS/atlas-code-1c) · [Совместная работа](quickstart/together.md)
+
 Выбранные изменения версий для Windows x64. Установочные файлы доступны там, где оформлена подписка. [Обновления на сайте](https://neuro-1c.ru/guide/updates) · [Личный кабинет](https://account.neuro-1c.ru/licenses)
 
 ## 29 декабря 2026 · Атлас кода 1.2.6

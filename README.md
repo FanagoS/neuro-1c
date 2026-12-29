@@ -1,33 +1,32 @@
 # Нейро 1С
 
-**Инструменты для разработчиков, аналитиков и поддержки 1С.** MCP Inspector помогает проверить ответ ИИ по коду и данным базы. «Атлас кода» показывает связи объектов и помогает вернуться к прошлому решению в новом чате.
+**Инструменты для разработки и поддержки 1С.** Исследуйте код и данные вместе с ИИ, проверяйте выводы по исходным строкам и сохраняйте найденные решения для следующих задач.
 
-[Сайт](https://neuro-1c.ru/) · [Быстрый старт](quickstart/) · [Скачать настройки и примеры (ZIP)](https://github.com/FanagoS/neuro-1c/releases/download/starter-1.0/neuro-1c-quickstart.zip) · [Обновления](CHANGELOG.md)
+[Сайт Нейро 1С](https://neuro-1c.ru/) · [Учебные задачи и статьи](articles/README.md) · [Совместная настройка](quickstart/together.md) · [Личный кабинет](https://account.neuro-1c.ru/licenses)
 
-| [MCP Inspector для 1С](https://neuro-1c.ru/products/7) | [Атлас кода](https://neuro-1c.ru/products/16) |
+| [MCP Inspector для 1С](https://github.com/FanagoS/mcp-inspector-1c) | [Атлас кода](https://github.com/FanagoS/atlas-code-1c) |
 |:---|:---|
 | [![Видео. Откуда лишние шесть часов в отчёте](assets/inspector.jpg)](https://neuro-1c.ru/products/7#product-video) | [![Видео. Как найти прошлое решение в новом чате](assets/atlas.jpg)](https://neuro-1c.ru/products/16#product-video) |
-| В табеле 32 часа, в отчёте 38. Найдите запрос, откройте исходные строки и проверьте, где появились лишние шесть часов. | Бонус снова начислен дважды. Найдите прошлый разбор, посмотрите связанные модули и проверьте, подходит ли старое решение к текущей версии. |
-| [Смотреть разбор](https://neuro-1c.ru/products/7#product-video) · [Подключить к Codex](quickstart/inspector.md) | [Смотреть разбор](https://neuro-1c.ru/products/16#product-video) · [Открыть учебный граф](quickstart/atlas.md) |
+| **Где расходятся код и данные?** Найдите запрос отчёта, проверьте движения и сравните строки до и после соединения. | **Как мы уже решали похожую задачу?** Откройте граф конфигурации, найдите прошлый разбор и проверьте его на новом релизе. |
+| [Документация и настройки](https://github.com/FanagoS/mcp-inspector-1c) · [Демо](https://neuro-1c.ru/products/7#product-video) · [Стоимость](https://neuro-1c.ru/products/7#price) | [Документация и примеры](https://github.com/FanagoS/atlas-code-1c) · [Демо](https://neuro-1c.ru/products/16#product-video) · [Стоимость](https://neuro-1c.ru/products/16#plans) |
 
 ## С чего начать
 
-- **Без установки.** [Попробуйте задачу «32 или 38 часов?»](examples/hours.md) Есть исходные строки, подсказка и ответ для самопроверки. Задачу можно дать любому ИИ.
-- **С учебной базой.** [Скачайте шаблоны настроек](quickstart/), подключите Inspector через MCP (Model Context Protocol) и выполните запрос, который вернёт единицу.
-- **С выгрузкой конфигурации.** [Постройте карту проекта](quickstart/atlas.md) и найдите объекты, связанные с нужным регистром. Граф можно изучать без ИИ и подключения к базе.
+- **Без установки.** Решите задачу [«В табеле 32 часа, в отчёте 38»](examples/hours.md) или проверьте, [почему бонус начислили дважды](https://github.com/FanagoS/atlas-code-1c/blob/main/examples/bonus.md).
+- **С учебной базой.** Выберите [Codex, Claude Code или Cursor](https://github.com/FanagoS/mcp-inspector-1c/blob/main/docs/clients.md) и проверьте первый запрос к 1С.
+- **С выгрузкой XML и BSL.** [Постройте граф](https://github.com/FanagoS/atlas-code-1c/blob/main/docs/start.md) и посмотрите связи интересующего регистра.
+- **С обеими программами.** [Свяжите базу с проектом](quickstart/together.md). Посмотрите, как найти подтверждённое решение в новом чате.
 
-Обе программы работают в Windows x64. Подписки приобретаются отдельно. Для совместной работы можно [связать Inspector с проектом «Атласа»](quickstart/atlas.md#together).
+Обе программы для Windows x64 доступны по отдельным подпискам. Здесь размещены открытые учебные материалы. Установочные файлы доступны по месту покупки.
 
-**[Получить доступ на сайте](https://neuro-1c.ru/) · [Мои лицензии и загрузки](https://account.neuro-1c.ru/licenses)**
+## Выпуски и помощь
 
-## Обновления и обратная связь
+| Проект | Обновления | Публичные вопросы |
+|---|---|---|
+| MCP Inspector | [Выпуски](https://github.com/FanagoS/mcp-inspector-1c/releases) | [Ошибки, настройка и идеи](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose) |
+| Атлас кода | [Выпуски](https://github.com/FanagoS/atlas-code-1c/releases) | [Ошибки, настройка и идеи](https://github.com/FanagoS/atlas-code-1c/issues/new/choose) |
+| Совместная работа и учебные материалы | [Общий комплект](https://github.com/FanagoS/neuro-1c/releases) | [Обсуждение](https://github.com/FanagoS/neuro-1c/issues) · [Новое обращение](https://github.com/FanagoS/neuro-1c/issues/new/choose) |
 
-В [журнале выпусков](CHANGELOG.md) указаны изменения и действия после обновления. Чтобы получать уведомления о [новых выпусках](https://github.com/FanagoS/neuro-1c/releases), выберите **Watch → Custom → Releases**. В [Issues](https://github.com/FanagoS/neuro-1c/issues) можно проверить, обсуждали ли уже ваш вопрос.
+Уведомления о выпусках можно включить отдельно в каждом проекте через **Watch → Custom → Releases**. [Все изменения на сайте](https://neuro-1c.ru/guide/updates).
 
-[Сообщить об ошибке](https://github.com/FanagoS/neuro-1c/issues/new?template=01-bug.yml) · [Помощь с настройкой](https://github.com/FanagoS/neuro-1c/issues/new?template=02-setup.yml) · [Предложить улучшение](https://github.com/FanagoS/neuro-1c/issues/new?template=03-idea.yml)
-
-Обращения видны всем. [Что можно приложить к сообщению](CONTRIBUTING.md).
-
-Для вопросов о заказах и активации на сайте используйте [закрытую форму поддержки](https://account.neuro-1c.ru/contact?topic=support). Если покупали на Инфостарте, обратитесь через свой заказ на площадке.
-
-Здесь опубликованы документация, учебные материалы и шаблоны настроек. Исходный код и установочные файлы коммерческих программ в репозиторий не входят.
+Для личных вопросов об оплате и ключах используйте [закрытую поддержку](https://account.neuro-1c.ru/contact?topic=support). Для заказа на Инфостарте обратитесь через площадку.

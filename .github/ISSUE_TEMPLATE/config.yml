@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: MCP Inspector для 1С
+    url: https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose
+    about: Настройка клиента, вопросы по инструментам и сообщения об ошибках Inspector.
+  - name: Атлас кода
+    url: https://github.com/FanagoS/atlas-code-1c/issues/new/choose
+    about: Граф, обучение, интеграции и вопросы по работе с проектом.
   - name: Заказ, оплата или активация на сайте
     url: https://account.neuro-1c.ru/contact?topic=support
     about: Закрытое обращение в поддержку Нейро 1С. Для заказа на Инфостарте пишите через площадку.
