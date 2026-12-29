@@ -2,7 +2,7 @@
 
 **Инструменты для разработчиков, аналитиков и поддержки 1С.** MCP Inspector помогает проверить ответ ИИ по коду и данным базы. «Атлас кода» показывает связи объектов и помогает вернуться к прошлому решению в новом чате.
 
-[Сайт](https://neuro-1c.ru/) · [Быстрый старт](quickstart/) · [Обновления](CHANGELOG.md) · [Задать вопрос или сообщить об ошибке](https://github.com/FanagoS/neuro-1c/issues/new/choose)
+[Сайт](https://neuro-1c.ru/) · [Быстрый старт](quickstart/) · [Скачать настройки и примеры (ZIP)](https://github.com/FanagoS/neuro-1c/releases/download/starter-1.0/neuro-1c-quickstart.zip) · [Обновления](CHANGELOG.md)
 
 | [MCP Inspector для 1С](https://neuro-1c.ru/products/7) | [Атлас кода](https://neuro-1c.ru/products/16) |
 |:---|:---|
@@ -22,7 +22,7 @@
 
 ## Обновления и обратная связь
 
-В [журнале выпусков](CHANGELOG.md) указаны изменения и действия после обновления. В [Issues](https://github.com/FanagoS/neuro-1c/issues) можно проверить, обсуждали ли уже ваш вопрос.
+В [журнале выпусков](CHANGELOG.md) указаны изменения и действия после обновления. Чтобы получать уведомления о [новых выпусках](https://github.com/FanagoS/neuro-1c/releases), выберите **Watch → Custom → Releases**. В [Issues](https://github.com/FanagoS/neuro-1c/issues) можно проверить, обсуждали ли уже ваш вопрос.
 
 [Сообщить об ошибке](https://github.com/FanagoS/neuro-1c/issues/new?template=01-bug.yml) · [Помощь с настройкой](https://github.com/FanagoS/neuro-1c/issues/new?template=02-setup.yml) · [Предложить улучшение](https://github.com/FanagoS/neuro-1c/issues/new?template=03-idea.yml)
 
