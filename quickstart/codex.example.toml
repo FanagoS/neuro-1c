@@ -1,6 +1,6 @@
 [mcp_servers.inspector]
-command = 'C:\MCPInspector\mcp-inspector.exe'
-args = ['--config', 'C:\MCPInspector\config.json']
+command = '<INSPECTOR_EXE>'
+args = ['--config', '<INSPECTOR_CONFIG>']
 env_vars = ["INSPECTOR_USER", "INSPECTOR_PASSWORD"]
 startup_timeout_sec = 120
 tool_timeout_sec = 300
@@ -8,3 +8,5 @@ tool_timeout_sec = 300
 [mcp_servers.inspector.env]
 INSPECTOR_READ_ONLY = "1"
 INSPECTOR_PRIVACY = "on"
+INSPECTOR_METRICS = "0"
+ATLAS_METRICS = "0"
